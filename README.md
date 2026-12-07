@@ -18,7 +18,7 @@
 | Sector | Cliente | Vía |
 |---|---|---|
 | Salud | Sura-Sanitas | SONDA |
-| Banca | Davivienda Centroamérica | Manpower |
+| Banca | Davivienda Centroamérica | ManpowerGroup |
 | Banca | Dale! | SQA S.A. |
 | Telecomunicaciones | Movistar | SQA S.A. |
 
