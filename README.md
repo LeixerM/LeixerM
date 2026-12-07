@@ -17,7 +17,7 @@
 
 | Sector | Cliente | Vía |
 |---|---|---|
-| Salud | Sura-Sanitas (nov. 2025 – actualidad) | SONDA |
+| Salud | Sura-Sanitas | SONDA |
 | Banca | Davivienda Centroamérica | Manpower |
 | Banca | Dale! | SQA S.A. |
 | Telecomunicaciones | Movistar | SQA S.A. |
